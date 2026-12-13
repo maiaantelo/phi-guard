@@ -1,0 +1,20 @@
+{"text": "Patient Maria L. Gonzalez, DOB 07/22/1961, MRN: 55102938, seen today.", "phi": ["Maria L. Gonzalez", "07/22/1961", "55102938"]}
+{"text": "Call the daughter at 814-555-0199 or email rosa.g@example.org.", "phi": ["814-555-0199", "rosa.g@example.org"]}
+{"text": "SSN: 219-09-9999. Member ID: QWE123456789.", "phi": ["219-09-9999", "QWE123456789"]}
+{"text": "Mr. Thomas Reed lives at 77 Oak Avenue, Pittsburgh PA 15213.", "phi": ["Thomas Reed", "77 Oak Avenue", "15213"]}
+{"text": "Dr. Patel reviewed the CT on March 3, 2026.", "phi": ["Patel", "March 3, 2026"]}
+{"text": "The patient is 94 years old and lives alone.", "phi": ["94"]}
+{"text": "Prescriber NPI 1245319599, account number 4410093321.", "phi": ["1245319599", "4410093321"]}
+{"text": "Portal login from 192.168.10.44 at https://portal.example-health.org/u/8812", "phi": ["192.168.10.44", "https://portal.example-health.org/u/8812"]}
+{"text": "Card on file 4111 1111 1111 1111 for copay.", "phi": ["4111 1111 1111 1111"]}
+{"text": "Name: Kevin O'Brien. Admitted 2026-01-09.", "phi": ["Kevin O'Brien", "2026-01-09"]}
+{"text": "Blood pressure 128/82, heart rate 76, temperature 98.6 F.", "phi": []}
+{"text": "Metformin 500 mg twice daily; lisinopril 10 mg once daily.", "phi": []}
+{"text": "HbA1c 8.2%, LDL 131 mg/dL, eGFR 74.", "phi": []}
+{"text": "The patient is 45 years old with a history of asthma.", "phi": []}
+{"text": "Follow up in 2 weeks at the General Hospital cardiology clinic.", "phi": []}
+{"text": "Order 12345 was shipped with 3 boxes of gauze.", "phi": []}
+{"text": "Emergency Department triage level 3, chief complaint chest pain.", "phi": []}
+{"text": "Sarah Kim was admitted for observation after a syncopal episode.", "phi": ["Sarah Kim"]}
+{"text": "Medical record number A4471923; chart reviewed by nursing.", "phi": ["A4471923"]}
+{"text": "Insurance ID: HMO88271635 verified at registration.", "phi": ["HMO88271635"]}

@@ -1,0 +1,8 @@
+{
+  "block_at": 0.8,
+  "review_at": 0.5,
+  "block_on_review": false,
+  "min_phi_confidence": 0.5,
+  "rehydrate_output": true,
+  "scan_documents": true
+}

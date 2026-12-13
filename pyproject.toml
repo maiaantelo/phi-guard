@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phi-guard"
+version = "0.1.0"
+description = "Security gateway for LLMs that handle protected health information: prompt-injection defense, PHI de-identification, output checks and a tamper-evident audit log."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Maia Antelo"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+phi-guard = "phi_guard.cli:main"
+
+[tool.setuptools]
+packages = ["phi_guard"]
+
+[tool.setuptools.package-data]
+phi_guard = ["demo.html"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
